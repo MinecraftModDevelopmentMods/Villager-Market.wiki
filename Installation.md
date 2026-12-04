@@ -1,6 +1,6 @@
 ## Pick the file for your game
 
-Find your Minecraft version and loader in your launcher or modpack first. These filenames describe **2.0.2**. Check [GitHub Releases](https://github.com/MinecraftModDevelopmentMods/Villager-Market/releases) or [CurseForge files](https://www.curseforge.com/minecraft/mc-mods/villager-market/files/all) for availability.
+Find your Minecraft version and loader in your launcher or modpack first. These filenames describe **2.0.2**. Check [the 2.0.2 release](https://github.com/MinecraftModDevelopmentMods/Villager-Market/releases/tag/2.0.2) or [CurseForge files](https://www.curseforge.com/minecraft/mc-mods/villager-market/files/all) for availability.
 
 | Minecraft | Loader | Java | File for 2.0.2 |
 | --- | --- | --- | --- |

@@ -6,7 +6,7 @@ Welcome to the Villager-Market wiki!
 
 ## Start here
 
-These guides cover **Villager Market 2.0.2**. Check the [release list](https://github.com/MinecraftModDevelopmentMods/Villager-Market/releases) for published builds.
+These guides cover **Villager Market 2.0.2**. [Download 2.0.2](https://github.com/MinecraftModDevelopmentMods/Villager-Market/releases/tag/2.0.2) for your Minecraft version and loader.
 
 | I want to… | Guide |
 | --- | --- |

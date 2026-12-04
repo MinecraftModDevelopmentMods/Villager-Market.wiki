@@ -1,6 +1,6 @@
 ## Choose a supplier
 
-> **Coming in 2.0.2 (unreleased)** — Forge 1.12.2 gets an optional villager lock. On 1.20.1 and later, machines can find job sites up to three blocks above them. Earlier modern builds check only the block immediately above.
+> **New in 2.0.2** — Forge 1.12.2 gets an optional villager lock. On 1.20.1 and later, machines can find job sites up to three blocks above them. Earlier modern builds check only the block immediately above.
 
 The regular market always lists village trades. The automaton can also trade with one villager. The way you select that villager depends on your Minecraft version.
 
