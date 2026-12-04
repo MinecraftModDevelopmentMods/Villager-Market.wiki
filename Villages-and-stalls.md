@@ -25,17 +25,17 @@ The regular **Villager Market** has no mode button. On **1.20.1 and later**, the
 
 ### Lock a villager in place
 
-After you switch to **Stall**, look immediately **left of the Stall button**. In this example, the name **Bea** at the top left tells you which villager the machine has found.
+After you switch to **Stall**, look for the **padlock immediately left of Stall**. Hover over it to see **Lock** or **Unlock**. In this example, the name **Bea** at the top left tells you which villager the machine has found.
 
-![Forge 1.12.2 stall with Bea selected and the Lock button immediately left of Stall](https://raw.githubusercontent.com/wiki/MinecraftModDevelopmentMods/Villager-Market/images/forge-1.12.2-stall-lock.png)
+![Forge 1.12.2 stall with Bea selected and an open padlock immediately left of Stall](https://raw.githubusercontent.com/wiki/MinecraftModDevelopmentMods/Villager-Market/images/forge-1.12.2-stall-lock.png?padlock=1)
 
 1. Give the villager a safe place to stand in the column above the machine, with solid footing and room for their head. Take them out of any boat or minecart.
-2. Click **Lock**. The button changes to **Unlock**. The machine centers the current stall villager on their block. If the stall is empty, the first eligible villager to enter takes the spot.
+2. Click the **open padlock** to enable the lock. The padlock closes. The machine centers the current stall villager on their block. If the stall is empty, the first eligible villager to enter takes the spot.
 3. Select a trade and supply payment when you’re ready. The lock works without payment, even when redstone pauses the machine. Within eight blocks, each player sees the villager turn toward them on their own screen.
 
-**Unlock** lets the villager move while keeping Stall mode. Switching to **Village** or breaking the machine releases them too. Lock stays on across restarts and waits for a replacement if the villager dies. Existing stalls start unlocked.
+Click the **closed padlock** to let the villager move while keeping Stall mode. Switching to **Village** or breaking the machine releases them too. Lock stays on across restarts and waits for a replacement if the villager dies. Existing stalls start unlocked.
 
-The **[locked]** text beside a trade means the villager has run out of stock. Clicking **Unlock** won’t restock a trade.
+The **[locked]** text beside a trade means the villager has run out of stock. Opening the padlock won’t restock a trade.
 
 ## Job sites on 1.20.1 and later
 

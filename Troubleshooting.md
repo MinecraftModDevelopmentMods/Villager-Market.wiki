@@ -10,8 +10,8 @@
 | --- | --- |
 | **Job site** with no offers | In the upcoming 2.0.2 build, check the nearest workstation 1–3 blocks straight above the machine, including through floors. It needs a loaded owner. Clear the whole column of job sites for village trades. |
 | **No villager above** | Check the villager’s feet are in the same column, one to three blocks above the 1.12.2 automaton. |
-| No **Lock** button | In the upcoming Forge 1.12.2 build, open the automaton and click **Village** first. [Find Lock beside Stall](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls#lock-a-villager-in-place). |
-| **Unlock** shows but nobody stays in place | Make sure the villager has offers, is out of their vehicle and has a clear standing space on solid footing at the center of the column. |
+| No padlock icon | In the upcoming Forge 1.12.2 build, open the automaton and click **Village** first. [Find the padlock beside Stall](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls#lock-a-villager-in-place). |
+| The padlock is closed but nobody stays in place | Make sure the villager has offers, is out of their vehicle and has a clear standing space on solid footing at the center of the column. |
 | Missing profession list and Similar button | Single-supplier mode hides both. Return to Village mode to restore them. |
 | Red cross or **[locked]** | The offer is out of stock. Check the villager’s own trades. The machine remembers its selection while it waits. |
 | Payment visible but no result | Compare both machine slots with the current price. Empty the output and temporarily choose **Ignores redstone**. Check that the selected supplier still offers that trade. |
