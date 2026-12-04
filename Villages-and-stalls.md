@@ -1,10 +1,12 @@
 ## Choose a supplier
 
+> **Coming in 2.0.2 (unreleased)** — Forge 1.12.2 gets an optional villager lock. On 1.20.1 and later, machines can find job sites up to three blocks above them. Earlier modern builds check only the block immediately above.
+
 The regular market always lists village trades. The automaton can also trade with one villager. The way you select that villager depends on your Minecraft version.
 
 | Minecraft | Village trading | One supplier |
 | --- | --- | --- |
-| 1.20.1, 1.21.1 and 26.3 | Villagers linked to the village through a claimed bed, bell or job site | Put a claimed job site directly above the machine. |
+| 1.20.1, 1.21.1 and 26.3 | Villagers linked to the village through a claimed bed, bell or job site | Put a claimed job site 1–3 blocks straight above the machine. |
 | Forge 1.12.2 | Nearest village, with a local search if no village is found | Open the **Market Automaton** and click **Village** in the top-right corner. [See screenshot below](#switch-to-stall-mode-on-forge-1122). |
 
 Only loaded villagers can supply trades. A wandering trader won’t appear in the market.
@@ -21,11 +23,38 @@ Click **Stall** to switch back. Each automaton remembers its own setting.
 
 The regular **Villager Market** has no mode button. On **1.20.1 and later**, the automaton switches automatically when you place a job site above it.
 
+### Lock a villager in place
+
+After you switch to **Stall**, look immediately **left of the Stall button**. In this example, the name **Bea** at the top left tells you which villager the machine has found.
+
+![Forge 1.12.2 stall with Bea selected and the Lock button immediately left of Stall](https://raw.githubusercontent.com/wiki/MinecraftModDevelopmentMods/Villager-Market/images/forge-1.12.2-stall-lock.png)
+
+1. Give the villager a safe place to stand in the column above the machine, with solid footing and room for their head. Take them out of any boat or minecart.
+2. Click **Lock**. The button changes to **Unlock**. The machine centers the current stall villager on their block. If the stall is empty, the first eligible villager to enter takes the spot.
+3. Select a trade and supply payment when you’re ready. The lock works without payment, even when redstone pauses the machine. Within eight blocks, each player sees the villager turn toward them on their own screen.
+
+**Unlock** lets the villager move while keeping Stall mode. Switching to **Village** or breaking the machine releases them too. Lock stays on across restarts and waits for a replacement if the villager dies. Existing stalls start unlocked.
+
+The **[locked]** text beside a trade means the villager has run out of stock. Clicking **Unlock** won’t restock a trade.
+
 ## Job sites on 1.20.1 and later
 
-Place the automaton directly **under** the intended villager’s job site. For example, use a librarian’s claimed lectern. The top-right label changes to **Job site** automatically. It shows the current mode.
+The automaton checks **one, two, then three blocks straight up** for a job site. The nearest job site controls the machine. The top-right label changes to **Job site** automatically. Only the villager who claimed that block can supply trades, even if they’re standing elsewhere. There’s no Lock button on these versions.
 
-The owner can stand elsewhere. If nobody claims the job site, the list stays empty. If the wrong villager appears, check who claimed the block. Remove the job site to return to village trading. Feed payment from the side so the job site can stay in place.
+### Hide a machine under the floor
+
+For a librarian, line up these blocks vertically. Keep the lectern accessible to its owner. Feed payment into the side of the buried machine.
+
+| Height | Block |
+| --- | --- |
+| +2 | Lectern claimed by the librarian |
+| +1 | Solid floor |
+| 0 | Market Automaton |
+| −1 | Hopper pointing into storage |
+
+A job site at **+1** still works. For a thicker floor, put a second floor block at **+2** and the lectern at **+3**. A job site at **+4** or in the next column is out of range.
+
+**Check existing setups after upgrading.** A workstation on the floor above may now take over a village-wide machine. An unclaimed nearer site leaves the list empty, even if a farther one has an owner. To restore village trading, move the machine sideways or clear all job sites from the three blocks above it.
 
 ## Two side-by-side stalls on Forge 1.12.2
 

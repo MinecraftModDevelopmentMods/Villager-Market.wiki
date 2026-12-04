@@ -13,7 +13,7 @@ These guides cover **Villager Market 2.0.2**. Check the [release list](https://g
 | Choose the right jar for my game or server | [Installation](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Installation) |
 | Craft a market, read the trade counts and buy in bulk | [Your first trade](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Your-first-trade) |
 | Feed a machine with hoppers, control it with redstone and collect XP | [Market Automaton](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Market-Automaton) |
-| Trade with a specific villager or build two adjacent stalls | [Villages and stalls](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls) |
+| Lock a villager in a stall or hide a machine under the floor | [Villages and stalls](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls) |
 | Find a missing villager or get a stalled machine running | [Troubleshooting](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Troubleshooting) |
 
 ## Quick recipes

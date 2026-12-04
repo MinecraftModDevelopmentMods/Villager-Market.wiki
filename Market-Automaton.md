@@ -9,6 +9,10 @@
 
 In this example the selected trade costs **14 raw porkchops**. The machine holds **5**, so it needs **9 more**. The stacks in the player inventory below won’t be spent automatically. **[max: 7]** shows the remaining stock.
 
+## Choose a stall layout
+
+In the upcoming 2.0.2 build, Forge 1.12.2 players can [lock a villager behind a counter](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls#lock-a-villager-in-place). On 1.20.1 and later, [hide the machine under a floor](https://github.com/MinecraftModDevelopmentMods/Villager-Market/wiki/Villages-and-stalls#hide-a-machine-under-the-floor) with a claimed job site up to three blocks above it.
+
 ## Connect hoppers
 
 | Position | Connection |
